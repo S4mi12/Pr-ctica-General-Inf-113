@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Núcleo de Telemetría y Conversión Cuántica</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+</head>
+
+
+<body>
+
+    <header>
+
+        <div><h1 class="neon-skyblue">PÁGINA DE S.A.M.I.</h1></div>
+
+    </header>
+    <div class="padre">
+        <nav>
+            
+            <H2 class="neon-purple">MENÚ</H2>
+            <div><a href="../index.html">INICIO</a></div>
+            <div><a href="../pags/pag1.html">PAG1</a></div>
+            <div><a href="../pags/pag2.html">PAG2</a></div>
+            <div><a href="../pags/pag3.html">PAG3</a></div>
+            <div><a href="../pags/pag4.html">PAG4</a></div>
+            <div><a href="../pags/ejm.html">PAG5</a></div>        
+            <img src="../imags/Cyber3.gif" alt="ERROR">
+        </nav>
+
+        <section>
+            <div>
+                <h1 class="neon-purple">MÓDULO DE TELEMETRÍA: CONVERSOR DE BASES MULTIDIRECCIONAL</h1>
+                <p>Traduzca cualquier coordenada entre los sistemas de navegación oficiales de la Federación.</p>
+            </div>
+
+            <div class="form">
+                <h3 class="neon-skyblue">CONVERSOR DE BASES</h3>
+                
+                <label>BASE ORIGEN:</label>
+                <select id="base-origen">
+                    <option value="10">Decimal (Base 10)</option>
+                    <option value="2">Binario (Base 2)</option>
+                    <option value="4">Cuaternario (Base 4)</option>
+                    <option value="8">Octal (Base 8)</option>
+                    <option value="16">Hexadecimal (Base 16)</option>
+                </select>
+                <br><br>
+                <label>NÚMERO / COORDENADA:</label>
+                <input type="text" id="numero-entrada" placeholder="Ej: 255, 11111111 o FF">
+                <br><br>
+                <label>BASE DESTINO:</label><br>
+                <select id="base-destino">
+                    <option value="10">Decimal (Base 10)</option>
+                    <option value="2">Binario (Base 2)</option>
+                    <option value="4">Cuaternario (Base 4)</option>
+                    <option value="8">Octal (Base 8)</option>
+                    <option value="16">Hexadecimal (Base 16)</option>
+                </select>
+                <br>
+                <button type="button" onclick="calcularGeneral()">CALC</button>
+
+                <div id="result">
+                    COORDENADA CALCULADA:<br> <span id="resultado-texto"></span>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <div><h3> Desarrollado por: T. Samuel Mamani Espinoza , 2026 </h3></div>
+    </footer>
+    <script src="../js/js2.js"></script>
+</body>
+
+
+</html>

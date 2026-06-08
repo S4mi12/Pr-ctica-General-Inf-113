@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Tripulación</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+</head>
+
+
+<body>
+
+    <header>
+
+        <div><h1 class="neon-skyblue">PÁGINA DE S.A.M.I.</h1></div>
+
+    </header>
+    <div class="padre">
+        <nav>
+            
+            <H2 class="neon-purple">MENÚ</H2>
+            <div><a href="../index.html">INICIO</a></div>
+            <div><a href="../pags/pag1.html">PAG1</a></div>
+            <div><a href="../pags/pag2.html">PAG2</a></div>
+            <div><a href="../pags/pag3.html">PAG3</a></div>
+            <div><a href="../pags/pag4.html">PAG4</a></div>
+            <div><a href="../pags/ejm.html">PAG5</a></div>        
+            <img src="../imags/Cyber3.gif" alt="ERROR">
+        </nav>
+
+        <section>
+            
+            <div>
+                <H1 class="neon-purple">SISTEMA DE CONTROL DE ADUANA: REGISTRO DE TRIPULACIÓN</H1>
+                <p>Todo pasajero orgánico, sintético o híbrido debe registrar sus especificaciones biométricas antes de autorizar el salto hiperespacial</p>
+            </div>
+            <div>
+                <form id="formulario">
+                    <h1 class="neon-magenta">Formulario de Registro</h1>
+                    <div class="form">
+                        <label>Nombre Completo del Pasajero</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juanito Alubia">
+                    </div>
+                    <div class="form">
+                        <label for="cib-id">Código de Identificación Interplanetaria (CIB-ID):</label>
+                        <input type="text" id="cib-id" name="cib-id" required placeholder="Ej: CIB-9982-X">
+                    </div>
+                    <div class="form">
+                        <label for="biologia">Tipo de Biología:</label>
+                        <select id="biologia" name="biologia" required>
+                            <option value="">-- Seleccione una opción --</option>
+                            <option value="humano">Humano (Orgánico Puro)</option>
+                            <option value="ciborg">Cíborg (Mejoras Cibernéticas)</option>
+                            <option value="androide">Androide / I.A. (Sintético)</option>
+                            <option value="siliceo">Silíceo (Vida de Cristal)</option>
+                        </select>
+                    </div>
+                    <div class="form">
+                        <label for="destino">Destino de Viaje:</label>
+                        <select id="destino" name="destino" required>
+                            <option value="">-- Seleccione el cuadrante --</option>
+                            <option value="alfa">1. Estación Órbita Alfa</option>
+                            <option value="luna">2. Domos Lunares Selene (La Luna)</option>
+                            <option value="marte">3. Dunas del Sector Norte (Marte)</option>
+                            <option value="saturno">4. Anillos de Hielo (Saturno)</option>
+                            <option value="venus">5. Estación Flotante Venus-Cloud</option>
+                            <option value="neon">6. Nebulosa Neón (Espacio Profundo)</option>
+                        </select>
+                    </div>
+                    <div class="form">
+                        <input type="checkbox" id="seguro" name="seguro">
+                        <label for="seguro"><br>¿Cuenta con seguro contra desfases temporales?</label>
+                    </div>
+                    <div class="form">
+                        <button type="button" onclick="ejecutarAduana()">REGISTRAR TRIPULANTE Y EMITIR TICKET</button>
+                    </div>
+                                       
+
+                </form>
+
+            </div>
+
+        </section>
+    </div>
+    <footer>
+        <div><h3> Desarrollado por: T. Samuel Mamani Espinoza , 2026 </h3></div>
+    </footer>
+    <script src="../js/js1.js"></script>
+</body>
+
+
+</html>

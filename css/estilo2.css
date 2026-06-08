@@ -1,0 +1,277 @@
+body{
+    background-color: #051b1f;
+    padding: 15px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    transition: 1.2s;
+}
+a:hover{
+    font-size: 20px;
+    color: #fff;      
+    text-transform: uppercase;       
+    
+    text-shadow: 
+        0 0 5px #00d2ff,   
+        0 0 10px #00d2ff,  
+        0 0 20px #00d2ff,  
+        0 0 40px #0088cc,  
+        0 0 80px #002244;
+}
+h1{
+    font-size: 50px;
+}
+.neon-skyblue{
+    color: #fff;      
+    text-transform: uppercase;
+    font-size: 80px;    
+    
+    text-shadow: 
+        0 0 5px #00d2ff,   
+        0 0 10px #00d2ff,  
+        0 0 20px #00d2ff,  
+        0 0 40px #0088cc,  
+        0 0 80px #002244;  
+}
+.neon-magenta {
+    color: #ffffff; 
+    text-transform: uppercase;
+    font-weight: bold;    
+    
+    text-shadow: 
+        0 0 5px #ff00ff,   
+        0 0 10px #ff00ff,  
+        0 0 20px #ff00ff,  
+        0 0 40px #aa00aa,  
+        0 0 80px #440044;
+}
+.neon-purple {
+    color: #ffffff; 
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 30px;    
+    
+    text-shadow: 
+        0 0 5px #9b51e0,   
+        0 0 10px #9b51e0,  
+        0 0 20px #800080,  
+        0 0 40px #6a0dad,  
+        0 0 80px #240046;  
+}
+header{
+    background-color: #302f2f;
+    width: auto;
+    height: 200px;
+    background-color: #a7a5a5;
+    background-image: url('../imags/img1.jpg');        
+    background-repeat: no-repeat;        
+    background-position: center;        
+    background-size: 100% 100%;
+    padding: 25px;
+    font-size: 420px;
+    div{
+        text-align: center;
+        margin: 10px;                     
+    }    
+}
+        
+
+.padre{
+    display: flex;
+    
+    
+}
+
+
+nav{    
+    background-color: #0f0a1b;
+    width: 30%;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+    img{
+        width: 100%;
+        height: auto;
+    }
+    
+    div{
+        padding: 10px;
+        height: 30px;
+        text-align: center;
+        margin: 10px;        
+        background-color: #363636;
+        transition: 0.8s;
+    }
+     div:hover{
+        background-color: #000000;     
+        padding: 25px;
+        font-size: 20px;
+        color: #fff;
+         
+        text-transform: uppercase;       
+        
+        text-shadow: 
+            0 0 5px #00d2ff,   
+            0 0 10px #00d2ff,  
+            0 0 20px #00d2ff,  
+            0 0 40px #0088cc,  
+            0 0 80px #002244;
+    }
+        
+}
+section{
+    background-color: #181515;
+    width: 70%;
+    height: auto;
+    padding: 10px;
+    h1{
+        text-align: center;
+        margin: 10px;        
+        background-color: #5e5e5e00;
+    }
+    table{
+        color: #ffffff;
+        width: 100%;
+        height: auto;
+    }
+    .principal{
+        background-color: black;
+    }
+    td{
+        background-color: #0f0f20;
+        height: 600px;
+        width: 50%;
+        padding: 40px;            
+    }
+    .td1{
+        div{
+            width: 96%;
+            height: 60%;
+            padding: 10px;
+            background-color: black;
+            .rojo{
+                background-color: red;
+                width: auto;
+                height: 28%;
+            }
+            .amarillo{
+                background-color: yellow;
+                width: auto;
+                height: 28%;
+            }   
+            .verde{
+                background-color: green;
+                width: auto;
+                height: 28%;
+            }                    
+            
+        }
+    }
+    .td2{        
+        .naranja{
+            width: auto;
+            height: 300px;
+            padding: 60px;            
+            background-color: orange;
+
+            .azul{
+                background-color: blue; 
+                padding: 60px;               
+                height: 60%;                
+                width: auto;
+
+                .amarillo{
+                    background-color: yellow; 
+                    width: auto;                       
+                    height: 94%;
+                } 
+
+            }      
+            
+        }   
+                          
+    }
+    .td3{
+        div{
+            width: 96%;
+            height: 60%;
+            padding: 10px;
+            background-color: black;
+            display: flex;
+            .rojo{
+                background-color: red;
+                
+                height: 94%;
+            }
+            .amarillo{
+                background-color: yellow;
+                
+                height: 94%;
+            }   
+            .verde{
+                background-color: green;
+                
+                height: 94%;
+            }                    
+            
+        }
+    }       
+        
+}
+.td4{        
+        .negro{
+            width: auto;
+            height: 300px;
+            padding: 70px;            
+            background-color: black;
+            border-radius: 100%;
+
+            .plomo{
+                background-color: gray; 
+                padding: 70px;               
+                height: 50%;                
+                width: auto;
+                border-radius: 100%;
+
+                .amarillo{
+                    background-color: yellow; 
+                    width: auto;                       
+                    height: 94%;
+                    border-radius: 100%;
+
+                    
+                } 
+
+            }      
+            
+        }   
+                          
+    }
+
+footer{
+    background-color: #2c2c2c;
+    width: auto;
+    height: 100px;
+    padding: 10px;
+    text-align: center;
+    div{     
+        height: auto;
+        padding: 9px;   
+        text-align: center;
+        margin: 10px;        
+        background-color: #18191a;
+        font-size: 20px;
+        color: #fff; 
+        font-family: sans-serif; 
+        text-transform: uppercase;       
+        
+        text-shadow: 
+            0 0 5px #00d2ff,   
+            0 0 10px #00d2ff,  
+            0 0 20px #00d2ff,  
+            0 0 40px #0088cc,  
+            0 0 80px #002244;
+    }
+        
+}
